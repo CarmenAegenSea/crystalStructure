@@ -1,0 +1,14 @@
+# 虚拟环境
+crystal/
+crystal_build_env/
+.venv/
+
+# 打包输出
+dist/
+build/
+
+# Python 缓存
+__pycache__/
+
+# 配置文件（含 API 密钥）
+config.json
